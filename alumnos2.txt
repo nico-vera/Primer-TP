@@ -1,0 +1,5 @@
+145687 Gaston Murano gmurano@fi.uba.ar 7
+134567 Rocio Martinez rmartinez@fi.uba.ar 6
+223456 Maximiliano Torres mtorres@fi.uba.ar 9
+98765 Tomas Sebastian tsebastian@fi.uba.ar 2
+252333 Roman Segovia rsegovia@fi.uba.ar 3

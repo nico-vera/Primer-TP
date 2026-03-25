@@ -1,0 +1,5 @@
+104012 Matias Pascal mpascal@fi.uba.ar 1
+234123 Mauricio Diaz mdiaz@fi.uba.ar 7
+225312 Roberto Gomez rgomez@fi.uba.ar 9
+279215 Sergio Rojas srojas@fi.uba.ar 8
+87654 Andres Vasquez avasquez@fi.uba.ar 10
